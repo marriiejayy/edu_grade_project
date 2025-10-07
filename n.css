@@ -1,0 +1,424 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom right, #0ea3e6, #1a2330);
+    height: 100vh;
+
+}
+
+#logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-top: 60px;
+    margin-bottom: 40px;
+   
+}
+
+.main-container {
+    background-color: rgb(255, 255, 255, 0.1);
+    color: white;
+    height: 100%;
+    width: 30%;
+    border-radius: 15px;
+    padding: 30px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small; 
+    min-height: 100vh;   
+}
+
+p {
+    color:  #94bed4;
+    text-align: center;
+    font-size: 24px;
+}
+
+.username-details {
+    /* font-weight: lighter; */
+    color:  white;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-size: 24px;
+
+}
+
+.password-details {
+    /* font-weight: lighter; */
+    color:  white;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-size: 24px;
+}
+
+.fa-eye, .fa-eye-slash {
+    position: absolute;
+    right: 15px;
+    top: 65%; /* Adjust this value to center it properly */
+    transform: translateY(-50%);
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.fa-eye:hover, .fa-eye-slash:hover {
+    color: #2196F3;
+}
+
+input {
+    background-color: rgb(255, 255, 255, 0.1);
+    /* border: none; */
+    border-radius: 5px;
+    border: solid 1px #94bed4;
+    margin-top: 10px;
+    padding: 12px;
+    width: 500px;
+    font-size: 24px;
+}
+
+input::placeholder {
+  /* color: #588fae; */
+  /* color: #5790b1 */
+  color: rgb(161, 164, 167)
+}
+
+.log-for {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+    margin-bottom: 12px;
+   
+}
+
+#button-login {
+    background-color: #0ea5e9;
+    color: white;
+    margin-top: 20px;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    width: 500px;
+    font-size: 24px;
+}
+
+#forgot {
+    text-align: center;
+    padding: 15px;
+    color:  #94bed4;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.or p {
+    margin: 0;
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#button-loginTwo {
+
+    background-color: white;
+    color: black;
+    margin-top: 0px;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    width: 500px;
+    font-size: 24px;
+}
+ 
+
+@media (max-width:680px) {
+    .body {
+        width: 100%;
+        font-size: 24px;
+        
+    }
+}
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom right, #0ea3e6, #1a2330);
+    height: 100vh;
+    margin: 0; /* Added this */
+}
+
+#logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.main-container {
+    background-color: rgba(255, 255, 255, 0.1); /* Fixed rgba syntax */
+    color: white;
+    height: auto; /* Changed from 100% to auto */
+    width: 30%;
+    border-radius: 15px;
+    padding: 30px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small; 
+    min-height: auto; /* Changed from 100vh to auto */
+    backdrop-filter: blur(10px); /* Added for glass effect */
+}
+
+p {
+    color: #94bed4;
+    text-align: center;
+    font-size: 16px; /* Reduced from 24px - 24px is too big for paragraph */
+}
+
+.username-details {
+    color: white;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-size: 24px;
+}
+
+.password-details {
+    color: white;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-size: 24px;
+    position: relative; /* ADDED THIS - crucial for eye icon positioning */
+}
+
+/* FIXED EYE ICON POSITIONING */
+.fa-eye, .fa-eye-slash {
+    position: absolute;
+    right: 20px; /* Increased from 15px */
+    top: 55px; /* Adjusted position */
+    transform: translateY(-50%);
+    color: #94bed4; /* Changed to match your theme */
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-size: 20px; /* Added size */
+    z-index: 2; /* Ensure it's above input */
+}
+
+.fa-eye:hover, .fa-eye-slash:hover {
+    color: #0ea5e9; /* Changed to your primary color */
+}
+
+input {
+    background-color: rgba(255, 255, 255, 0.1); /* Fixed rgba */
+    border-radius: 5px;
+    border: solid 1px #94bed4;
+    margin-top: 10px;
+    padding: 12px 45px 12px 12px; /* Added right padding for eye icon */
+    width: 100%; /* Changed from 500px to 100% for responsiveness */
+    font-size: 18px; /* Reduced from 24px - 24px is very large */
+    color: white; /* Added so text is visible */
+    box-sizing: border-box; /* Added for proper sizing */
+}
+
+input::placeholder {
+    color: rgb(161, 164, 167);
+}
+
+input:focus {
+    outline: none;
+    border-color: #0ea5e9; /* Added focus state */
+    box-shadow: 0 0 5px rgba(14, 165, 233, 0.5); /* Added glow effect */
+}
+
+.log-for {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+#button-login {
+    background-color: #0ea5e9;
+    color: white;
+    margin-top: 20px;
+    border: none;
+    padding: 12px; /* Increased padding */
+    border-radius: 6px;
+    width: 100%; /* Changed from 500px to 100% */
+    font-size: 18px; /* Reduced from 24px */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#button-login:hover {
+    background-color: #0d94d1; /* Added hover effect */
+}
+
+#forgot {
+    text-align: center;
+    padding: 15px;
+    color: #94bed4;
+    margin-top: 20px;
+    font-size: 16px;
+    text-decoration: none; /* Added to remove underline */
+}
+
+#forgot:hover {
+    color: #0ea5e9; /* Added hover effect */
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background-color: #94bed4; /* Changed to match your theme */
+}
+
+.or p {
+    margin: 0;
+    color: #94bed4; /* Changed from white to match theme */
+    font-weight: bold;
+    padding: 0 10px;
+    font-size: 16px; /* Added specific size */
+}
+
+#button-loginTwo {
+    background-color: white;
+    color: black;
+    margin-top: 0px;
+    border: none;
+    padding: 12px; /* Increased padding */
+    border-radius: 6px;
+    width: 100%; /* Changed from 500px to 100% */
+    font-size: 18px; /* Reduced from 24px */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#button-loginTwo:hover {
+    background-color: #f0f0f0; /* Added hover effect */
+    transform: translateY(-2px); /* Added lift effect */
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        width: 90%;
+        padding: 20px;
+    }
+    
+    input, #button-login, #button-loginTwo {
+        width: 100%;
+    }
+}
+
+/* IMPROVED RESPONSIVE DESIGN */
+/* @media (max-width: 1200px) {
+    .main-container {
+        width: 40%;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-container {
+        width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        width: 70%;
+        padding: 20px 30px;
+    }
+    
+    h2 {
+        margin-top: 40px;
+        margin-bottom: 30px;
+        font-size: 22px;
+    }
+    
+    .username-details,
+    .password-details {
+        font-size: 20px;
+        margin-top: 35px;
+        margin-bottom: 20px;
+    }
+    
+    input {
+        font-size: 16px;
+        padding: 10px 40px 10px 10px;
+    }
+    
+    #button-login,
+    #button-loginTwo {
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-container {
+        width: 90%;
+        padding: 20px;
+    }
+    
+    body {
+        padding: 10px;
+    }
+    
+    h2 {
+        font-size: 20px;
+        margin-top: 30px;
+        margin-bottom: 25px;
+    }
+    
+    .username-details,
+    .password-details {
+        font-size: 18px;
+        margin-top: 25px;
+        margin-bottom: 15px;
+    }
+} */
